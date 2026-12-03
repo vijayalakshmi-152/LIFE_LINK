@@ -1,0 +1,509 @@
+
+/* Basic page styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+/* Navigation bar styling */
+
+header {
+    background-color: #C62828;
+    color: white;
+    padding: 20px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #FFDADA;
+}
+
+/* Hero section styling */
+
+.hero {
+    background-color: #FCE8E8;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #C62828;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #444444;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* Button styling */
+
+.btn {
+    display: inline-block;
+    background-color: #C62828;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    margin: 10px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #8E0000;
+}
+
+/* Why Donate Blood section */
+
+.why-donate {
+    text-align: center;
+    padding: 70px 40px;
+    background-color: #ffffff;
+}
+
+.why-donate h2 {
+    font-size: 32px;
+    color: #C62828;
+    margin-bottom: 15px;
+}
+
+.why-donate > p {
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+/* Cards layout */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #FCE8E8;
+    padding: 30px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.card h3 {
+    color: #C62828;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #444444;
+    line-height: 1.6;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* Footer styling */
+
+footer {
+    background-color: #8E0000;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+/* Responsive design */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+}
+
+
+/* Donor Registration Page */
+
+.registration {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: #FCE8E8;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.registration h1 {
+    text-align: center;
+    color: #C62828;
+    margin-bottom: 12px;
+}
+
+.registration > p {
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+#donorForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#donorForm label {
+    font-weight: bold;
+    color: #333;
+}
+
+#donorForm input,
+#donorForm select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+#donorForm button {
+    background-color: #C62828;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#donorForm button:hover {
+    background-color: #8E0000;
+}
+
+/* About Page */
+
+.about {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: #FCE8E8;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    line-height: 1.8;
+}
+
+.about h1 {
+    text-align: center;
+    color: #C62828;
+    margin-bottom: 25px;
+}
+
+.about h2 {
+    color: #C62828;
+    margin-top: 25px;
+}
+
+.about p {
+    color: #333;
+    text-align: justify;
+}
+
+/* Find Donors Page */
+
+.find-donors {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: #FCE8E8;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.find-donors h1 {
+    text-align: center;
+    color: #C62828;
+    margin-bottom: 12px;
+}
+
+.find-donors > p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#searchForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#searchForm label {
+    font-weight: bold;
+}
+
+#searchForm input,
+#searchForm select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#searchForm button {
+    background-color: #C62828;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#searchForm button:hover {
+    background-color: #8E0000;
+}
+
+/* Request Blood Page */
+
+.request-blood {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: #FCE8E8;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.request-blood h1 {
+    text-align: center;
+    color: #C62828;
+    margin-bottom: 12px;
+}
+
+.request-blood > p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#requestForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#requestForm label {
+    font-weight: bold;
+    color: #333;
+}
+
+#requestForm input,
+#requestForm select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#requestForm button {
+    background-color: #C62828;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#requestForm button:hover {
+    background-color: #8E0000;
+}
+
+/* Contact Page */
+
+.contact {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: #FCE8E8;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contact h1 {
+    text-align: center;
+    color: #C62828;
+    margin-bottom: 12px;
+}
+
+.contact > p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.contact-details {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.contact-details h2 {
+    color: #C62828;
+}
+
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#contactForm label {
+    font-weight: bold;
+}
+
+#contactForm input,
+#contactForm textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+#contactForm button {
+    background-color: #C62828;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#contactForm button:hover {
+    background-color: #8E0000;
+}
+#searchResults {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #fff0f0;
+    border-radius: 10px;
+}
+
+#searchResults p {
+    background-color: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 4px solid #d62828;
+    border-radius: 5px;
+    color: #333;
+}
+.demo-note {
+    font-size: 14px;
+    color: #777;
+    background-color: #fff5f5;
+    padding: 12px;
+    border-left: 4px solid #d62828;
+    border-radius: 5px;
+    margin: 15px 0 20px;
+}
+.welcome-banner {
+    background-color: #fff0f0;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.welcome-banner h1 {
+    color: #142d4e;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.welcome-banner p {
+    color: #444444;
+    font-size: 18px;
+}
+@media (max-width: 600px) {
+    .welcome-banner h1 {
+        font-size: 25px;
+    }
+
+    .welcome-banner p {
+        font-size: 15px;
+    }
+
+    .welcome-banner {
+        padding: 20px 10px;
+    }
+}
