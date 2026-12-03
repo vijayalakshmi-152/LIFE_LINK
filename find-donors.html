@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Donors - LIFE LINK</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h2>LIFE LINK</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="register.html">Register</a>
+        <a href="find-donors.html">Find Donors</a>
+        <a href="request.html">Request Blood</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="find-donors">
+    <h1>Find Blood Donors</h1>
+    <p>Search for sample donors by blood group and city.</p>
+
+<p class="demo-note">
+    Disclaimer: The donor information displayed is sample data used for academic demonstration purposes only.
+</p>
+    <form id="searchForm">
+
+        <label for="searchBloodGroup">Select Blood Group</label>
+        <select id="searchBloodGroup" required>
+            <option value="">Choose Blood Group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+            <option>O+</option>
+            <option>O-</option>
+        </select>
+
+        <label for="searchCity">Enter City</label>
+        <input type="text" id="searchCity"
+               placeholder="Enter city name" required>
+
+        <button type="submit">Search Donors</button>
+
+    </form>
+
+    <div id="searchResults"></div>
+</section>
+
+<script src="js/search.js"></script>
+<footer>
+    <p>© 2026 LIFE LINK | Donate Blood, Save Lives.</p>
+</footer>
+</body>
+</html>
